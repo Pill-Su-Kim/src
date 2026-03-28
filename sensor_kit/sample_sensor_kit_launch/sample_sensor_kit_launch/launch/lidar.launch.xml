@@ -25,7 +25,7 @@
       </include>
     </group>
 
-    <!-- <group> //KPS_260328_(left_lidar_off)
+    <!-- <group> KPS_260328_(left_lidar_off)
       <push-ros-namespace namespace="left"/>
       <include file="$(find-pkg-share common_sensor_launch)/launch/velodyne_VLP16.launch.xml">
         <arg name="max_range" value="5.0"/>
@@ -42,7 +42,7 @@
         <arg name="container_name" value="$(var pointcloud_container_name)"/>
       </include>
     </group> 
-    <group> //KPS_260328_(right_lidar_off)
+    <group> KPS_260328_(right_lidar_off)
       <push-ros-namespace namespace="right"/>
       <include file="$(find-pkg-share common_sensor_launch)/launch/velodyne_VLP16.launch.xml">
         <arg name="max_range" value="5.0"/>
@@ -60,7 +60,7 @@
       </include>
     </group> -->
 
-    <!-- <group> //KPS_260328_(rear_lidar_off)
+    <!-- <group> KPS_260328_(rear_lidar_off)
       <push-ros-namespace namespace="rear"/>
       <include file="$(find-pkg-share common_sensor_launch)/launch/velodyne_VLP16.launch.xml">
         <arg name="max_range" value="1.5"/>
